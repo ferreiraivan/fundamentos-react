@@ -1,17 +1,29 @@
-import React from 'react';
-import ReactDOM from 'react-dom/client';
-import './index.css';
-import App from './App';
-import reportWebVitals from './reportWebVitals';
+import './index.css'
+// import ReactDOM from 'react-dom' -> Esta deprecated
+import {createRoot} from "react-dom/client";
+import React from "react";
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
+// importar componente proprio, exportado em seu arquivo original como "EXPORT DEFAULT", pode ter qualquer nome desde que tenha primeira letra maiuscula
+import App from "./App";
+
+const el = document.getElementById('root');
+const root = createRoot(el);
+// Passando string, o conteudo será exatamente o que esta escrito
+// ReactDOM.render('Olá React!!!', el); Esta deprecated
+
+// Passando tag (tag HTML dentro do scopo react é o JSX) fora de uma string, o conteudo será apenas o que esta escrito dentro da tag
+// root.render(
+//     <div>
+//         <First></First>
+//         <WithParameters
+//             title='Student Situation'
+//             student='Pedro da Sirva'
+//             score={9.3}
+//         />
+//         <Fragment />
+//     </div>
+// );
+
 root.render(
-  <React.StrictMode>
     <App />
-  </React.StrictMode>
 );
-
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();

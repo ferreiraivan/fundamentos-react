@@ -1,0 +1,23 @@
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th {
+    align-content: baseline;
+    border: 1px solid rgb(160 160 160);
+    background-color: darkcyan;
+    /*white-space: nowrap;*/
+}
+
+td {
+    border: 1px solid rgb(160 160 160);
+}
+
+tbody .Par {
+    background-color: #ddd;
+}
+
+tbody .Impar {
+    background-color: #ccc;
+}
